@@ -47,6 +47,7 @@ next-env.d.ts
 /profile-pics/
 /public/البشرى/
 /public/تمكين/
+/public/مشاريع جديده/
 *.pdf
 !public/projects/rawasi/Rawasi-Brand-Guidelines-Optimized.pdf
 !public/projects/trendana/trendana-case-study.pdf
@@ -57,6 +58,10 @@ next-env.d.ts
 !public/packaging/2/asala-rice-packaging.pdf
 !public/projects/alboshra/alboshra-company-profile.pdf
 !public/projects/tamkeen/tamkeen-cooperative-company-profile.pdf
+!public/projects/sinwan/sinwan-company-profile.pdf
+!public/projects/tadaruk/tadaruk-company-profile.pdf
+!public/projects/aroos-albahar/aroos-albahar-company-profile.pdf
+!public/projects/madar-energy/madar-energy-association-profile.pdf
 
 # facebook temporary posts folder
 facebook_ready_posts/

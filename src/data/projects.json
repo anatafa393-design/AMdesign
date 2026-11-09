@@ -1,5 +1,653 @@
 [
   {
+    "id": "sinwan-profile",
+    "title": "Al Sinwan Al Tayeb Architectural Woodwork & Joinery Profile",
+    "category": "Company Profile",
+    "heroImage": "/projects/sinwan/cover.webp",
+    "overview": "Al Sinwan Al Tayeb Carpentry Co. (شركة الصنوان الطيب للنجارة) is an esteemed Saudi woodworking and architectural joinery enterprise based in Dammam, Eastern Province (CR: 7030799931). Operating under SASO and high-end manufacturing standards, the firm specializes in bespoke architectural woodwork, interior wood decor, custom corporate furniture, luxury residential fit-outs, and hospitality joinery. We engineered an authoritative 15-page corporate profile reflecting the firm's craftsmanship, CNC precision wood manufacturing, and turnkey contract execution across the Kingdom.",
+    "deliverables": [
+      "Corporate Profile & Editorial Art Direction",
+      "SASO Compliance & High-End Woodwork Quality Standards",
+      "Turnkey Architectural Joinery & Interior Decor Hierarchy",
+      "Custom Corporate, Hospitality & Residential Furniture Showcase",
+      "CNC Precision Wood Manufacturing & Technical Workshop Infrastructure",
+      "Photorealistic 3D Executive Desk & Catalog Presentation Mockups (4 Renders)",
+      "15-Page High-Definition Executive Landscape PDF"
+    ],
+    "pdfUrl": "/projects/sinwan/sinwan-company-profile.pdf",
+    "gallery": [
+      {
+        "id": "sinwan-mockup-1",
+        "type": "image",
+        "content": "/projects/sinwan/mockup-1.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "sinwan-mockup-2",
+        "type": "image",
+        "content": "/projects/sinwan/mockup-2.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "sinwan-mockup-3",
+        "type": "image",
+        "content": "/projects/sinwan/mockup-3.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "sinwan-mockup-4",
+        "type": "image",
+        "content": "/projects/sinwan/mockup-4.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "sinwan-page-1",
+        "type": "image",
+        "content": "/projects/sinwan/page-1.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-2",
+        "type": "image",
+        "content": "/projects/sinwan/page-2.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-3",
+        "type": "image",
+        "content": "/projects/sinwan/page-3.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-4",
+        "type": "image",
+        "content": "/projects/sinwan/page-4.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-5",
+        "type": "image",
+        "content": "/projects/sinwan/page-5.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-6",
+        "type": "image",
+        "content": "/projects/sinwan/page-6.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-7",
+        "type": "image",
+        "content": "/projects/sinwan/page-7.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-8",
+        "type": "image",
+        "content": "/projects/sinwan/page-8.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-9",
+        "type": "image",
+        "content": "/projects/sinwan/page-9.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-10",
+        "type": "image",
+        "content": "/projects/sinwan/page-10.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-11",
+        "type": "image",
+        "content": "/projects/sinwan/page-11.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-12",
+        "type": "image",
+        "content": "/projects/sinwan/page-12.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-13",
+        "type": "image",
+        "content": "/projects/sinwan/page-13.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-14",
+        "type": "image",
+        "content": "/projects/sinwan/page-14.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "sinwan-page-15",
+        "type": "image",
+        "content": "/projects/sinwan/page-15.webp",
+        "group": "Profile Pages"
+      }
+    ],
+    "orientation": "landscape",
+    "layout": "masonry"
+  },
+  {
+    "id": "tadaruk-profile",
+    "title": "Tadaruk Fire Protection & Safety Systems Profile",
+    "category": "Company Profile",
+    "heroImage": "/projects/tadaruk/cover.webp",
+    "overview": "Tadaruk Protection Company (شركة تدارك للحماية) is a premier Saudi safety engineering and fire protection enterprise dedicated to safeguarding commercial, industrial, and government facilities across the Kingdom. Fully compliant with the Saudi Building Code (SBC-801) and international NFPA standards in direct alignment with Saudi Vision 2030, the company delivers integrated turn-key fire safety solutions, specialized firefighting networks, early detection systems, precision gas suppression, and continuous preventative maintenance. We developed a comprehensive 20-page executive corporate profile communicating their technical certifications, civil defense approvals, and mission-critical safety credentials.",
+    "deliverables": [
+      "Corporate Profile & Editorial Art Direction",
+      "Saudi Building Code (SBC-801) & NFPA Engineering Compliance",
+      "Fire Protection, Alarm & Suppression Systems Hierarchy",
+      "Civil Defense Regulatory Approvals & Safety Maintenance Framework",
+      "High-Risk Industrial & Commercial Facility Protection Case Studies",
+      "Photorealistic 3D Multi-Angle Executive Desk & Backdrop Mockups",
+      "20-Page High-Definition Executive Landscape PDF"
+    ],
+    "pdfUrl": "/projects/tadaruk/tadaruk-company-profile.pdf",
+    "gallery": [
+      {
+        "id": "tadaruk-mockup-1",
+        "type": "image",
+        "content": "/projects/tadaruk/mockup-1.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "tadaruk-mockup-2",
+        "type": "image",
+        "content": "/projects/tadaruk/mockup-2.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "tadaruk-page-1",
+        "type": "image",
+        "content": "/projects/tadaruk/page-1.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-2",
+        "type": "image",
+        "content": "/projects/tadaruk/page-2.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-3",
+        "type": "image",
+        "content": "/projects/tadaruk/page-3.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-4",
+        "type": "image",
+        "content": "/projects/tadaruk/page-4.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-5",
+        "type": "image",
+        "content": "/projects/tadaruk/page-5.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-6",
+        "type": "image",
+        "content": "/projects/tadaruk/page-6.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-7",
+        "type": "image",
+        "content": "/projects/tadaruk/page-7.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-8",
+        "type": "image",
+        "content": "/projects/tadaruk/page-8.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-9",
+        "type": "image",
+        "content": "/projects/tadaruk/page-9.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-10",
+        "type": "image",
+        "content": "/projects/tadaruk/page-10.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-11",
+        "type": "image",
+        "content": "/projects/tadaruk/page-11.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-12",
+        "type": "image",
+        "content": "/projects/tadaruk/page-12.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-13",
+        "type": "image",
+        "content": "/projects/tadaruk/page-13.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-14",
+        "type": "image",
+        "content": "/projects/tadaruk/page-14.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-15",
+        "type": "image",
+        "content": "/projects/tadaruk/page-15.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-16",
+        "type": "image",
+        "content": "/projects/tadaruk/page-16.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-17",
+        "type": "image",
+        "content": "/projects/tadaruk/page-17.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-18",
+        "type": "image",
+        "content": "/projects/tadaruk/page-18.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-19",
+        "type": "image",
+        "content": "/projects/tadaruk/page-19.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "tadaruk-page-20",
+        "type": "image",
+        "content": "/projects/tadaruk/page-20.webp",
+        "group": "Profile Pages"
+      }
+    ],
+    "orientation": "landscape",
+    "layout": "masonry"
+  },
+  {
+    "id": "aroos-albahar-profile",
+    "title": "Arus Albahar Investment Signage & Cladding Profile",
+    "category": "Company Profile",
+    "heroImage": "/projects/aroos-albahar/cover.webp",
+    "overview": "Arus Albahar Almutawasit Company for Investment (شركة عروس البحر المتوسط للاستثمار) is a leading Saudi advertising, signage, and architectural cladding firm based in Makkah Al-Mukarramah. The firm operates 8 integrated production sectors covering architectural ACP cladding, 3D channel letters, large-format UV and digital printing, digital LED video walls, wayfinding systems, and exhibition/conference booth fit-outs. We engineered a complete 24-page executive corporate profile reflecting their state-of-the-art CNC routers, laser metal cutters, hydraulic press brakes, and landmark commercial installations throughout the Holy Capital and Western Province.",
+    "deliverables": [
+      "Corporate Profile & Editorial Art Direction",
+      "8 Integrated Industrial & Advertising Production Sectors",
+      "Architectural Cladding (ACP) & CNC Perforated Facades Engineering",
+      "3D Channel Letters & Intelligent Smart LED Displays Framework",
+      "Wayfinding Navigation Systems & Exhibition Booth Architecture",
+      "Photorealistic 3D Modern Studio & Desk Brochure Mockups",
+      "24-Page High-Definition Executive Landscape PDF"
+    ],
+    "pdfUrl": "/projects/aroos-albahar/aroos-albahar-company-profile.pdf",
+    "gallery": [
+      {
+        "id": "aroos-mockup-1",
+        "type": "image",
+        "content": "/projects/aroos-albahar/mockup-1.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "aroos-mockup-2",
+        "type": "image",
+        "content": "/projects/aroos-albahar/mockup-2.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "aroos-page-1",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-1.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-2",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-2.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-3",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-3.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-4",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-4.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-5",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-5.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-6",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-6.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-7",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-7.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-8",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-8.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-9",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-9.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-10",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-10.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-11",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-11.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-12",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-12.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-13",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-13.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-14",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-14.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-15",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-15.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-16",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-16.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-17",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-17.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-18",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-18.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-19",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-19.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-20",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-20.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-21",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-21.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-22",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-22.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-23",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-23.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "aroos-page-24",
+        "type": "image",
+        "content": "/projects/aroos-albahar/page-24.webp",
+        "group": "Profile Pages"
+      }
+    ],
+    "orientation": "landscape",
+    "layout": "masonry"
+  },
+  {
+    "id": "madar-energy-profile",
+    "title": "Madar Energy Association Official Profile & Booklet",
+    "category": "Company Profile",
+    "heroImage": "/projects/madar-energy/cover.webp",
+    "overview": "Madar Energy Association (جمعية مدار الطاقة) is a pioneering Saudi non-profit association dedicated to driving energy efficiency, clean and renewable energy adoption, national capacity building, and sustainable innovation under the guiding theme 'Energy for the Future... Sustainability for the Nation'. Aligned with Saudi Vision 2030 and the Saudi Green Initiative, the association champions energy conservation programs, green building standards, community sustainability awareness, and specialized technical training. We created an inspiring 24-page official introductory booklet communicating the association's strategic pillars, governance model, and high-impact national energy initiatives.",
+    "deliverables": [
+      "Executive Profile & Official Association Booklet Art Direction",
+      "Saudi Vision 2030 & Saudi Green Initiative Strategic Alignment",
+      "Energy Efficiency, Clean Energy & Community Sustainability Matrix",
+      "Renewable Energy Adoption, Green Building & Innovation Frameworks",
+      "Capacity Building & Specialized Technical Training Programs",
+      "Photorealistic 3D Executive Desk & Concrete Multi-Angle Mockups (3 Renders)",
+      "24-Page High-Definition Executive Landscape PDF"
+    ],
+    "pdfUrl": "/projects/madar-energy/madar-energy-association-profile.pdf",
+    "gallery": [
+      {
+        "id": "madar-mockup-1",
+        "type": "image",
+        "content": "/projects/madar-energy/mockup-1.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "madar-mockup-2",
+        "type": "image",
+        "content": "/projects/madar-energy/mockup-2.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "madar-mockup-3",
+        "type": "image",
+        "content": "/projects/madar-energy/mockup-3.webp",
+        "group": "3D Mockups"
+      },
+      {
+        "id": "madar-page-1",
+        "type": "image",
+        "content": "/projects/madar-energy/page-1.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-2",
+        "type": "image",
+        "content": "/projects/madar-energy/page-2.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-3",
+        "type": "image",
+        "content": "/projects/madar-energy/page-3.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-4",
+        "type": "image",
+        "content": "/projects/madar-energy/page-4.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-5",
+        "type": "image",
+        "content": "/projects/madar-energy/page-5.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-6",
+        "type": "image",
+        "content": "/projects/madar-energy/page-6.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-7",
+        "type": "image",
+        "content": "/projects/madar-energy/page-7.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-8",
+        "type": "image",
+        "content": "/projects/madar-energy/page-8.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-9",
+        "type": "image",
+        "content": "/projects/madar-energy/page-9.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-10",
+        "type": "image",
+        "content": "/projects/madar-energy/page-10.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-11",
+        "type": "image",
+        "content": "/projects/madar-energy/page-11.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-12",
+        "type": "image",
+        "content": "/projects/madar-energy/page-12.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-13",
+        "type": "image",
+        "content": "/projects/madar-energy/page-13.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-14",
+        "type": "image",
+        "content": "/projects/madar-energy/page-14.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-15",
+        "type": "image",
+        "content": "/projects/madar-energy/page-15.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-16",
+        "type": "image",
+        "content": "/projects/madar-energy/page-16.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-17",
+        "type": "image",
+        "content": "/projects/madar-energy/page-17.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-18",
+        "type": "image",
+        "content": "/projects/madar-energy/page-18.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-19",
+        "type": "image",
+        "content": "/projects/madar-energy/page-19.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-20",
+        "type": "image",
+        "content": "/projects/madar-energy/page-20.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-21",
+        "type": "image",
+        "content": "/projects/madar-energy/page-21.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-22",
+        "type": "image",
+        "content": "/projects/madar-energy/page-22.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-23",
+        "type": "image",
+        "content": "/projects/madar-energy/page-23.webp",
+        "group": "Profile Pages"
+      },
+      {
+        "id": "madar-page-24",
+        "type": "image",
+        "content": "/projects/madar-energy/page-24.webp",
+        "group": "Profile Pages"
+      }
+    ],
+    "orientation": "landscape",
+    "layout": "masonry"
+  },
+  {
     "id": "tamkeen-profile",
     "title": "Tamkeen Cooperative Consulting & Training Profile",
     "category": "Company Profile",
