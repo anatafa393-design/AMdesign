@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, ExternalLink } from "lucide-react";
 import { getProjects } from "@/lib/getProjects";
@@ -11,6 +12,20 @@ export async function generateStaticParams() {
   return projects.map((project: any) => ({
     slug: project.id,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const projects = getProjects();
+  const project = projects.find((p: any) => p.id === slug) || projects[0];
+  return {
+    title: `${project.title} — تصميم أحمد الجمال (المصمم احمد الجمال)`,
+    description: `${project.overview} | من أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك - Ahmed Aljamal).`,
+  };
 }
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {

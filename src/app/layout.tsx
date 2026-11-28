@@ -27,14 +27,63 @@ const tajawal = Tajawal({
   weight: ["400", "500", "700", "800", "900"],
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://amdesign.vercel.app";
+
 export const metadata: Metadata = {
-  title: "Ahmed Aljamal — Premium Brand & Graphic Designer",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "أحمد الجمال | المصمم أحمد الجمال — مصمم جرافيك وهويات بصرية | Ahmed Aljamal",
+    template: "%s | المصمم أحمد الجمال — Ahmed Aljamal",
+  },
   description:
-    "I craft professional visual identities, logos, and websites for ambitious startups and businesses. Full-service brand design from A to Z.",
+    "الموقع الرسمي ومعرض أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك - Ahmed Aljamal). متخصص في تصميم الهويات البصرية، الشعارات، بروفايل الشركات، تغليف المنتجات، وتصميم المواقع الإلكترونية.",
+  keywords: [
+    "احمد الجمال",
+    "أحمد الجمال",
+    "المصمم احمد الجمال",
+    "المصمم أحمد الجمال",
+    "احمد الجمال مصمم جرافيك",
+    "أحمد الجمال مصمم جرافيك",
+    "مصمم جرافيك احمد الجمال",
+    "مصمم هويات بصرية احمد الجمال",
+    "تصميم شعارات احمد الجمال",
+    "تصميم بروفايل شركات",
+    "Ahmed Aljamal",
+    "Ahmed Elgamal",
+    "Ahmed Aljamal Graphic Designer",
+    "AMdesign",
+    "am_designart",
+  ],
+  authors: [{ name: "أحمد الجمال | Ahmed Aljamal", url: siteUrl }],
+  creator: "أحمد الجمال | Ahmed Aljamal",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Ahmed Aljamal — Premium Brand & Graphic Designer",
-    description: "Premium brand & graphic design services for ambitious startups. Elite visual branding, packaging, and web experiences.",
+    title: "أحمد الجمال | المصمم أحمد الجمال — مصمم جرافيك وهويات بصرية | Ahmed Aljamal",
+    description:
+      "معرض أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك). تصميم هويات بصرية، شعارات، بروفايل شركات، وتصميم مواقع احترافية.",
+    url: siteUrl,
+    siteName: "المصمم أحمد الجمال | Ahmed Aljamal",
+    locale: "ar_EG",
+    alternateLocale: ["en_US"],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "أحمد الجمال | المصمم أحمد الجمال — مصمم جرافيك | Ahmed Aljamal",
+    description:
+      "معرض أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك) — تصميم الهويات البصرية والشعارات وبروفايل الشركات والمواقع.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -48,9 +97,64 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": `${siteUrl}/#person`,
+        name: "أحمد الجمال",
+        alternateName: [
+          "احمد الجمال",
+          "أحمد الجمال",
+          "المصمم احمد الجمال",
+          "المصمم أحمد الجمال",
+          "احمد الجمال مصمم جرافيك",
+          "أحمد الجمال مصمم جرافيك",
+          "Ahmed Aljamal",
+          "Ahmed Elgamal",
+          "AMdesign",
+        ],
+        jobTitle: "مصمم جرافيك وهويات بصرية | Brand & Graphic Designer",
+        description:
+          "المصمم أحمد الجمال (احمد الجمال مصمم جرافيك) — خبير تصميم الهويات البصرية والشعارات وبروفايل الشركات وتغليف المنتجات وتطوير المواقع.",
+        url: siteUrl,
+        sameAs: [
+          "https://www.behance.net/amdesignart/projects",
+          "https://www.instagram.com/am_designart/",
+          "https://www.linkedin.com/in/ahmed-mostafa-6a5855233/",
+          "https://www.facebook.com/koistudi0/",
+        ],
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: siteUrl,
+        name: "المصمم أحمد الجمال | احمـد الجمال مصمم جرافيك | Ahmed Aljamal",
+        inLanguage: ["ar", "en"],
+        publisher: {
+          "@id": `${siteUrl}/#person`,
+        },
+      },
+    ],
+  };
+
   return (
-    <html lang="en" className={`${inter.variable} ${syne.variable} ${tajawal.variable}`}>
+    <html lang="ar" className={`${inter.variable} ${syne.variable} ${tajawal.variable}`}>
       <body className="bg-[#050505] text-white selection:bg-purple-500/30 font-sans overflow-x-hidden">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {/* Server-rendered bilingual SEO block for search engine crawlers */}
+        <div className="sr-only">
+          <h1>أحمد الجمال | المصمم أحمد الجمال | احمد الجمال مصمم جرافيك — Ahmed Aljamal Brand & Graphic Designer</h1>
+          <p>
+            أهلاً بك في الموقع الرسمي ومعرض أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك وهويات بصرية).
+            يقدم المصمم احمد الجمال خدمات تصميم الهوية البصرية المتكاملة، تصميم الشعارات، تصميم بروفايل الشركات (Company Profile)،
+            تصميم التغليف والعبوات، تصاميم السوشيال ميديا، وتصميم وتطوير المواقع الإلكترونية الاحترافية.
+          </p>
+        </div>
         <LanguageProvider>
           <MetaPixel />
           <header role="banner">
