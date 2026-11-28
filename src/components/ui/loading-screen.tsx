@@ -11,7 +11,7 @@ export default function LoadingScreen() {
     return () => clearTimeout(t);
   }, []);
 
-  const name = "Ahmed Aljamal";
+  const name = "Ahmed Aljammal";
 
   return (
     <AnimatePresence>

@@ -177,7 +177,7 @@ interface ParticleTypographyProps {
 }
 
 export default function ParticleTypography({
-  text   = "ALJAMAL",
+  text   = "ALJAMMAL",
   height = "70vh",
 }: ParticleTypographyProps) {
   const wrapRef    = useRef<HTMLDivElement>(null);

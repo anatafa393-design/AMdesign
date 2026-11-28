@@ -24,7 +24,7 @@ export async function generateMetadata({
   const project = projects.find((p: any) => p.id === slug) || projects[0];
   return {
     title: `${project.title} — تصميم أحمد الجمال (المصمم احمد الجمال)`,
-    description: `${project.overview} | من أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك - Ahmed Aljamal).`,
+    description: `${project.overview} | من أعمال المصمم أحمد الجمال (احمد الجمال مصمم جرافيك - Ahmed Aljammal).`,
   };
 }
 
