@@ -27,7 +27,7 @@ const tajawal = Tajawal({
   weight: ["400", "500", "700", "800", "900"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://amdesign.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://a-mdesign.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
