@@ -87,8 +87,8 @@ const contacts: ContactItem[] = [
   {
     labelEn: "Facebook",
     labelAr: "فيسبوك",
-    value: "Koi Studio",
-    href: "https://www.facebook.com/koistudi0/",
+    value: "Ahmed Aljammal",
+    href: "https://www.facebook.com/profile.php?id=61594903450540",
     Icon: FacebookIcon,
     color: "facebook",
     iconFrom: "from-[#1877F2]/20",

@@ -10,6 +10,7 @@ import { trackPixelEvent } from "@/components/MetaPixel";
 
 const socialLinks = [
   { label: "Wa", href: "https://wa.me/201145137067" },
+  { label: "Fb", href: "https://www.facebook.com/profile.php?id=61594903450540" },
   { label: "Li", href: "https://www.linkedin.com/in/ahmed-mostafa-6a5855233/" },
   { label: "Ig", href: "https://www.instagram.com/am_designart/" },
   { label: "Be", href: "https://www.behance.net/amdesignart/projects" },

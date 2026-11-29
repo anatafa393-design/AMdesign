@@ -131,7 +131,7 @@ export default function RootLayout({
           "https://www.behance.net/amdesignart/projects",
           "https://www.instagram.com/am_designart/",
           "https://www.linkedin.com/in/ahmed-mostafa-6a5855233/",
-          "https://www.facebook.com/koistudi0/",
+          "https://www.facebook.com/profile.php?id=61594903450540",
         ],
       },
       {
